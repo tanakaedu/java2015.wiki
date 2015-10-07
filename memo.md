@@ -1,0 +1,1 @@
+- ## [出席登録へ](http://edu.amdv.net/java/att.php)
